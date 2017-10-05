@@ -1,4 +1,5 @@
 OpenSSL packets to parse:
+(Passes location of ball and robots with confidence levels:)
 ssl-vision/src/shared/proto/messages_robocup_ssl_detection.proto
 Todo: Install graphical client to see what data looks like. 
 
