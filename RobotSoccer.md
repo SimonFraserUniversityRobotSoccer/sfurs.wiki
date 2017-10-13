@@ -1,5 +1,11 @@
 # Goals
- -Try training [Tensorflow](https://www.tensorflow.org/get_started/) with the [2D Simulation Leage](http://robocup.org/leagues/24) [(rules)](http://robocup.org/system/sub_leagues/rules_papers/000/000/024/original/RoboCup2016_SSL2D-Rules.pdf?1470243071) a la [this sweet video](https://www.youtube.com/watch?v=cP035M_w82s&feature=youtu.be).
+* Try training [Tensorflow](https://www.tensorflow.org/get_started/) with the [2D Simulation Leage](http://robocup.org/leagues/24) [(rules)](http://robocup.org/system/sub_leagues/rules_papers/000/000/024/original/RoboCup2016_SSL2D-Rules.pdf?1470243071) a la [this sweet video](https://www.youtube.com/watch?v=cP035M_w82s&feature=youtu.be).
+* Plan higher level module structure for higher level games awareness.
+  * Uncovered field areas
+  * Chance of shot to area of field
+  * Distance from teammates
+  * Seeing scoring opportunity?
+  * Chance of successful pass
 
 
 ## Todo
