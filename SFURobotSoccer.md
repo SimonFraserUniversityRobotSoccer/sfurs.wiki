@@ -2,9 +2,9 @@
 ## Goals and useful information
 
 ## Setup
-1. Install [Robocup Soccer Simulator Server](https://sourceforge.net/projects/sserver/) - development happens on [Github](https://github.com/rcsoccersim)
-  1. On Ububtu 16.10, I had to `apt install libboost-all-dev bison boost`
-  2. Anything else you don't have will be detailed in config.log
+1. Install [Robocup Soccer Simulator Server](https://sourceforge.net/projects/sserver/) - [HELP FORUM](https://sourceforge.net/p/sserver/discussion/) - Development happens on [Github](https://github.com/rcsoccersim)
+  * On Ububtu 16.10, I had to `apt install libboost-all-dev bison boost`
+  * Anything else you don't have will be detailed in config.log
 
 
 ## Goals
