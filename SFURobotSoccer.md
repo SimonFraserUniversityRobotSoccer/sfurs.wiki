@@ -1,6 +1,10 @@
 # SFU Robot Soccer
 ## Goals and useful information
 
+## Setup
+1. Install [Robocup Soccer Simulator Server](https://sourceforge.net/projects/sserver/) - development happens on [Github](https://github.com/rcsoccersim)
+
+
 ## Goals
 * Try training [Tensorflow](https://www.tensorflow.org/get_started/) with the [2D Simulation League] [(rules)](http://robocup.org/system/sub_leagues/rules_papers/000/000/024/original/RoboCup2016_SSL2D-Rules.pdf?1470243071) a la [this sweet video](https://www.youtube.com/watch?v=cP035M_w82s&feature=youtu.be).
 * Plan higher level module structure for higher level games awareness.
