@@ -35,4 +35,5 @@ https://github.com/roboime/
 Passes location of ball and robots with confidence levels. Data-packets are encoded using [Google Protocol Buffers](https://developers.google.com/protocol-buffers/)
 
 [ssl-vision/src/shared/proto/messages_robocup_ssl_detection.proto]
-[2D Simulation League]: http://robocup.org/leagues/24
+
+[2D Simulation League]:http://robocup.org/leagues/24
