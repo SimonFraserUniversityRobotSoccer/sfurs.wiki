@@ -19,31 +19,13 @@
 * [Sourceforge Help Forum](https://sourceforge.net/p/sserver/discussion/)
 * Development happens on [Github](https://github.com/rcsoccersim)
 
-
+#2D Simulator Planning
 ## Goals
 * Set up a basic [Tensorflow](https://www.tensorflow.org/get_started/) NN with the [2D Simulation League] [(rules)](http://robocup.org/system/sub_leagues/rules_papers/000/000/024/original/RoboCup2016_SSL2D-Rules.pdf?1470243071) a la [this sweet video](https://www.youtube.com/watch?v=cP035M_w82s&feature=youtu.be).
-
 
 ## Todo 
 - [x] Get server/monitor installed for [2D Simulation League] (the Robocup Soccer Simulator Server)
 - [ ] Run a test game on RCSS
 - [ ] Vote on software license (Probably GPLv3?)
-
-
-## Small Size League (SSL) Links and Info
-
-### Open source teams
-http://roboticopenplatform.org/
-
-https://tigers-mannheim.de/download/release2014/
-
-https://bitbucket.org/robofei/
-
-https://github.com/roboime/
-
-### SSL-Vision - Provided computer vision system
-Passes location of ball and robots with confidence levels. Data-packets are encoded using [Google Protocol Buffers](https://developers.google.com/protocol-buffers/)
-
-[Example SSL-Vision information packet we need to parse](ssl-vision/src/shared/proto/messages_robocup_ssl_detection.proto)
 
 [2D Simulation League]: http://robocup.org/leagues/24
