@@ -6,10 +6,11 @@
 
 ### Install:
 1. [Robocup Soccer Simulator Server](https://github.com/rcsoccersim/rcssserver/releases)
-  * Should install on the CSIL computers without issue.
-  * On personal Ubuntu machine (16.10) I had to 'apt install libboost-all-dev bison boost'. Needs QT, C++ dev stuff.
+  * To install on CSIL, we don't have admin permissions to install it system-wide, of course.
+  * **Install with './configure --prefix="/home/$USER/rcss"' to put the binary into rcss folder in your home directory.**
+  * On personal Ubuntu machine (16.10) I had to 'apt install libboost-all-dev bison boost'. Also needs QT, C++ dev stuff if you don't have it.
 2. [Robocup Soccer Simulator Monitor](https://github.com/rcsoccersim/rcssmonitor/releases)
-  * Had issues installing on CSIL, will provide file to run to fix the dependencies.
+  * Had issues installing on CSIL. Use [csil_rcss_monitor_install.sh](https://github.com/djlrevic/mishmash/blob/master/csil_rcss_monitor_install.sh) to install. Download the source, download this file into the source directory, run 'chmod +x csil_rcss_monitor_install.sh' if neccessary and then './csil_rcss_monitor_install.sh' to install. It runs ./config, changes some library dependencies, then make and make install's to your home directory (/home/$USER/rcss) which is where I'd recommend you install the server software too, if you're doing so.
 
 * [HELP FORUM](https://sourceforge.net/p/sserver/discussion/)
 * Development happens on [Github](https://github.com/rcsoccersim)
