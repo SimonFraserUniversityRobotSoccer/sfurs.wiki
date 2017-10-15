@@ -2,10 +2,17 @@
 ## Goals and useful information
 
 ## Setup
-1. Install [Robocup Soccer Simulator Server](https://sourceforge.net/projects/sserver/) - [HELP FORUM](https://sourceforge.net/p/sserver/discussion/) - Development happens on [Github](https://github.com/rcsoccersim)
-  * On Ububtu 16.10, I had to `apt install libboost-all-dev bison boost`
-  * Anything else you don't have will be detailed in config.log
-2. 
+**Reminder - when installing things from Github, check the "Releases" tab instead of just cloning the repo**
+
+1. Install:
+  1. [Robocup Soccer Simulator Server](https://github.com/rcsoccersim/rcssserver/releases)
+    * Should install on the CSIL computers without issue.
+      * On personal Ubuntu machine (16.10) I had to 'apt install libboost-all-dev bison boost'. Needs QT, C++ dev stuff.
+  2. [Robocup Soccer Simulator Monitor](https://github.com/rcsoccersim/rcssmonitor/releases)
+    * Had issues installing on CSIL, will provide file to run to fix the dependencies.
+  
+  * [HELP FORUM](https://sourceforge.net/p/sserver/discussion/)
+  * Development happens on [Github](https://github.com/rcsoccersim)
 
 
 ## Goals
@@ -19,8 +26,9 @@
 
 
 ## Todo/to explore
-1. Figure out interface for [2D Simulation League]
-2. Soccer Simulator - [RCSSServer version 15.3.0](https://sourceforge.net/projects/sserver/files/rcssserver/15.3.0/) and [RCSSServer Github](https://github.com/rcsoccersim/rcssserver)
+1. Get server/monitor installed for [2D Simulation League] (the Robocup Soccer Simulator Server)
+2. Run a test game on RCSS
+2. ~~Soccer Simulator - [RCSSServer version 15.3.0](https://sourceforge.net/projects/sserver/files/rcssserver/15.3.0/) and [RCSSServer Github](https://github.com/rcsoccersim/rcssserver~~
 
 
 ## Open source teams
@@ -39,4 +47,4 @@ Passes location of ball and robots with confidence levels. Data-packets are enco
 
 [ssl-vision/src/shared/proto/messages_robocup_ssl_detection.proto]
 
-[2D Simulation League]:http://robocup.org/leagues/24
+[2D Simulation League]: http://robocup.org/leagues/24
