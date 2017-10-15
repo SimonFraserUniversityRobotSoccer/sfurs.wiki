@@ -4,15 +4,15 @@
 ## Setup
 **Reminder - when installing things from Github, check the "Releases" tab instead of just cloning the repo**
 
-1. Install:
-  1. [Robocup Soccer Simulator Server](https://github.com/rcsoccersim/rcssserver/releases)
-    * Should install on the CSIL computers without issue.
-      * On personal Ubuntu machine (16.10) I had to 'apt install libboost-all-dev bison boost'. Needs QT, C++ dev stuff.
-  2. [Robocup Soccer Simulator Monitor](https://github.com/rcsoccersim/rcssmonitor/releases)
-    * Had issues installing on CSIL, will provide file to run to fix the dependencies.
-  
-  * [HELP FORUM](https://sourceforge.net/p/sserver/discussion/)
-  * Development happens on [Github](https://github.com/rcsoccersim)
+### Install:
+1. [Robocup Soccer Simulator Server](https://github.com/rcsoccersim/rcssserver/releases)
+  * Should install on the CSIL computers without issue.
+  * On personal Ubuntu machine (16.10) I had to 'apt install libboost-all-dev bison boost'. Needs QT, C++ dev stuff.
+2. [Robocup Soccer Simulator Monitor](https://github.com/rcsoccersim/rcssmonitor/releases)
+  * Had issues installing on CSIL, will provide file to run to fix the dependencies.
+
+* [HELP FORUM](https://sourceforge.net/p/sserver/discussion/)
+* Development happens on [Github](https://github.com/rcsoccersim)
 
 
 ## Goals
@@ -26,6 +26,7 @@
 
 
 ## Todo/to explore
+1. Put together version to run on CSIL
 1. Get server/monitor installed for [2D Simulation League] (the Robocup Soccer Simulator Server)
 2. Run a test game on RCSS
 2. ~~Soccer Simulator - [RCSSServer version 15.3.0](https://sourceforge.net/projects/sserver/files/rcssserver/15.3.0/) and [RCSSServer Github](https://github.com/rcsoccersim/rcssserver~~
