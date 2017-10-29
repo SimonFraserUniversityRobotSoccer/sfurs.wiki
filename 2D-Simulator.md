@@ -1,13 +1,21 @@
 ## 2D Simulator Setup
 
 ### Install:
+So I had some hiccups installing this. The easiest thing to do may be to set it up on a CSIL computer with the script included below. I'm looking into submitting a partch to make the Ubuntu install more friendly.
+
 1. ***[Robocup Soccer Simulator Server](https://github.com/rcsoccersim/rcssserver/releases)***
-  * To install on CSIL:
+  * To install on Ubuntu:
     1. Download the latest release from above. 
     2. Untar with 'tar -xf *filename*'
     3. Run ' ./configure --prefix="/home/$USER/rcss" ' (Sets it up to install into rcss folder in your home directory)
     4. Run 'make' and then 'make install' - you should have the server runnable in ~/home/$USER/rcss/bin
   * On personal Ubuntu machine (16.10) I had to 'apt install libboost-all-dev bison boost'. 
+
+  * To install on OSX:
+    1. Use [Homebrew](www.brew.sh)  to install Boost C++ library (`brew install boost')
+    2. ./configure && make
+    3. make install
+
 2. ***[Robocup Soccer Simulator Monitor](https://github.com/rcsoccersim/rcssmonitor/releases)***
   * A little bit of tweaking needed to install on CSIL machines.
     1. Download latest release from above link, untar it and navigate to directory.
