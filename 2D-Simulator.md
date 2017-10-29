@@ -24,6 +24,31 @@ So I had some hiccups installing this. The easiest thing to do may be to set it 
       *It runs ./configure --prefix="/home/$USER/rcss", points some libraries at the versions installed in CSIL, then make and make install's to your home directory (file to run is in /home/$USER/rcss/bin) 
     * Personal machines will need QT4, C++ dev packages. 
 
+  * To install on OSX:
+    1. brew install cartr/qt4/qt
+    2. ./configure && make
+
+3. ***[RCTools](https://osdn.net/projects/rctools/releases/)*** - basic AI agent to play a test game
+
+  * Download the latest librcsc above, librcsc-4.1.0.tar.gz at time of writing
+  * Untar and install librcsc first, via `./configure && make && sudo make install`
+
+  * Download the latest agent2d package above, agent2d-3.1.1.tar.gz
+  * Untar and install, via `./configure && make && make install`
+  * It actually installs into the `src` subdirectory, I renamed this to `agent2d` and moved it to the rcss folder.
+
+### Running the server, monitor, and test team
+  * ```bash
+    rcssserver &
+    rcssmonitor &
+    ```
+  * Then load the teams. Navigate to your agent2d folder and run: `./start.sh -t teamName &` and again for the opposing team.
+
+  * Kickoff with CTRL-k in the rcssmonitor window!
+    
+
+
+
 * [Sourceforge Help Forum](https://sourceforge.net/p/sserver/discussion/)
 * Development happens on [Github](https://github.com/rcsoccersim)
 
