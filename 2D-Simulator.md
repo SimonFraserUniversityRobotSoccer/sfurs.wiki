@@ -1,7 +1,7 @@
-## 2D Simulator Setup
+# Setup
 
-### Install:
-So I had some hiccups installing this. The easiest thing to do may be to set it up on a CSIL computer with the script included below. I'm looking into submitting a partch to make the Ubuntu install more friendly.
+## Install:
+There are a few hiccups installing this. I highly recommend putting all your downloaded source files in a rcss folder somewhere, and using the `./configure --prefix="/home/$USER/rcss` notation below to install things to a single folder, keeping your binaries all in one place and off the system path.
 
 1. ***[Robocup Soccer Simulator Server](https://github.com/rcsoccersim/rcssserver/releases)***
   * To install on Ubuntu:
@@ -22,14 +22,13 @@ So I had some hiccups installing this. The easiest thing to do may be to set it 
     2. Download [csil_rcss_monitor_install.sh](https://github.com/djlrevic/mishmash/blob/master/csil_rcss_monitor_install.sh) into that source directory. 
     3. Run 'chmod +x csil_rcss_monitor_install.sh' if neccessary and then './csil_rcss_monitor_install.sh' to install. 
       *It runs ./configure --prefix="/home/$USER/rcss", points some libraries at the versions installed in CSIL, then make and make install's to your home directory (file to run is in /home/$USER/rcss/bin) 
-    * Personal machines will need QT4, C++ dev packages. 
+    4. Personal machines will need QT4, C++ dev packages. 
 
   * To install on OSX:
     1. brew install cartr/qt4/qt
     2. ./configure && make
 
 3. ***[RCTools](https://osdn.net/projects/rctools/releases/)*** - basic AI agent to play a test game
-
   * Download the latest librcsc above, librcsc-4.1.0.tar.gz at time of writing
   * Untar and install librcsc first, via `./configure && make && sudo make install`
 
@@ -37,28 +36,26 @@ So I had some hiccups installing this. The easiest thing to do may be to set it 
   * Untar and install, via `./configure && make && make install`
   * It actually installs into the `src` subdirectory, I renamed this to `agent2d` and moved it to the rcss folder.
 
-### Running the server, monitor, and test team
+## Running the server, monitor, and test team
   * ```bash
     rcssserver &
     rcssmonitor &
     ```
   * Then load the teams. Navigate to your agent2d folder and run: `./start.sh -t teamName &` and again for the opposing team.
-
   * Kickoff with CTRL-k in the rcssmonitor window!
-    
 
+## Other links
+  * [Sourceforge Help Forum](https://sourceforge.net/p/sserver/discussion/)
 
-
-* [Sourceforge Help Forum](https://sourceforge.net/p/sserver/discussion/)
-* Development happens on [Github](https://github.com/rcsoccersim)
-
-# 2D Simulator Planning
+---
+# Planning
 ## Goals
-* Set up a basic [Tensorflow](https://www.tensorflow.org/get_started/) NN with the [2D Simulation League] [(rules)](http://robocup.org/system/sub_leagues/rules_papers/000/000/024/original/RoboCup2016_SSL2D-Rules.pdf?1470243071) a la [this sweet video](https://www.youtube.com/watch?v=cP035M_w82s&feature=youtu.be).
+  * Set up a basic [Tensorflow](https://www.tensorflow.org/get_started/) NN with the [2D Simulation League] [(rules)](http://robocup.org/system/sub_leagues/rules_papers/000/000/024/original/RoboCup2016_SSL2D-Rules.pdf?1470243071) a la [this sweet video](https://www.youtube.com/watch?v=cP035M_w82s&feature=youtu.be).
 
 ## Todo 
 - [x] Get server/monitor installed for [2D Simulation League] (the Robocup Soccer Simulator Server)
-- [ ] Run a test game on RCSS
+- [x] Run a test game on RCSS
+- [ ] Find open source team and try their AI on rcss
 - [ ] Vote on software license (Probably GPLv3?)
 
 [2D Simulation League]: http://robocup.org/leagues/24
